@@ -50,6 +50,8 @@ Notes:
 - **Applets** (`Applet` and most of `Algorithms`) no longer run in web browsers. Use an IDE that still supports `Applet`, or copy the drawing code into a `JFrame`, as `Surface.java` does.
 - These are desktop programs, so there is no live web version.
 
+Labs during BIM degree
+
 ## Author
 
 **Anita Dhanuk** | [GitHub](https://github.com/Imissanita)
